@@ -1,0 +1,11 @@
+{
+  "name": "cjspiller-media-build",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node prepare-media.cjs"
+  },
+  "dependencies": {
+    "heic-to": "1.6.7"
+  }
+}
