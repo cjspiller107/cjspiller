@@ -1,0 +1,24 @@
+{
+  "name": "cjspiller",
+  "main": "worker.js",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cjspiller-db",
+      "database_id": "28b892a6-16e2-4ff0-b2cc-3094242e1108"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "cjspiller-media"
+    }
+  ]
+}
