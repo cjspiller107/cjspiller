@@ -6,7 +6,11 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*",
+      "/admin",
+      "/admin/*"
+    ]
   },
   "d1_databases": [
     {
@@ -20,5 +24,6 @@
       "binding": "MEDIA",
       "bucket_name": "cjspiller-media"
     }
-  ]
+  ],
+  "keep_vars": true
 }
